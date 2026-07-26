@@ -1,0 +1,117 @@
+{
+  "business": {
+    "name": "Finishing Touches",
+    "tagline": "Tiles, bathrooms and tiling supplies in Monaghan",
+    "phone": "+3534782975",
+    "phoneDisplay": "(047) 82975",
+    "whatsapp": "+353876844834",
+    "email": "finishingtouchesmonaghan@gmail.com",
+    "address": "11 Park Street, Monaghan, H18 FW25, Ireland",
+    "mapQuery": "Finishing Touches, 11 Park Street, Monaghan, H18 FW25",
+    "years": "30+",
+    "facebook": "https://www.facebook.com/finishingtouchestiles/"
+  },
+  "openingHours": [
+    { "day": "Monday", "hours": "09:00-18:00" },
+    { "day": "Tuesday", "hours": "09:00-18:00" },
+    { "day": "Wednesday", "hours": "09:00-18:00" },
+    { "day": "Thursday", "hours": "09:00-18:00" },
+    { "day": "Friday", "hours": "09:00-18:00" },
+    { "day": "Saturday", "hours": "10:00-17:00" },
+    { "day": "Sunday", "hours": "Closed" }
+  ],
+  "products": [
+    "Wall Tiles",
+    "Floor Tiles",
+    "Bathroom Tiles",
+    "Outdoor Tiles",
+    "Porcelain Tiles",
+    "Ceramic Tiles",
+    "Mosaics",
+    "Adhesives",
+    "Grout",
+    "Tile Trim",
+    "Levelling Systems",
+    "Tiling Accessories"
+  ],
+  "brands": [
+    "Porcelanosa",
+    "Roca",
+    "BAL",
+    "Mapei",
+    "Genesis",
+    "Rubi"
+  ],
+  "gallery": [
+    {
+      "category": "Bathrooms",
+      "title": "Soft stone bathroom tiles",
+      "alt": "Bright bathroom with stone effect wall and floor tiles",
+      "src": "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "category": "Bathrooms",
+      "title": "Large format shower finish",
+      "alt": "Modern shower area finished with large format tiles",
+      "src": "https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "category": "Kitchens",
+      "title": "Clean kitchen splashback",
+      "alt": "Kitchen splashback with white tiles and warm cabinets",
+      "src": "https://images.unsplash.com/photo-1556912173-3bb406ef7e77?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "category": "Kitchens",
+      "title": "Patterned kitchen detail",
+      "alt": "Kitchen floor with patterned tiles",
+      "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "category": "Wood Effect",
+      "title": "Warm wood effect flooring",
+      "alt": "Wood effect tile floor in a bright room",
+      "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "category": "Wood Effect",
+      "title": "Natural plank style",
+      "alt": "Wood effect plank tiles running through a living space",
+      "src": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "category": "Marble Effect",
+      "title": "Elegant marble effect",
+      "alt": "Bathroom wall with marble effect tiles",
+      "src": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "category": "Marble Effect",
+      "title": "Polished feature wall",
+      "alt": "Marble effect tile feature wall in a refined interior",
+      "src": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "category": "Outdoor",
+      "title": "Outdoor porcelain patio",
+      "alt": "Outdoor tiled patio with stone effect porcelain paving",
+      "src": "https://images.unsplash.com/photo-1600566753151-384129cf4e3e?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "category": "Outdoor",
+      "title": "Garden path finish",
+      "alt": "Exterior walkway finished with neutral outdoor tiles",
+      "src": "https://images.unsplash.com/photo-1597047084897-51e81819a499?auto=format&fit=crop&w=1400&q=80"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Tony was very knowledgeable and did not try to upsell. A good selection of modern tiles at very good value.",
+      "name": "Local customer"
+    },
+    {
+      "quote": "Great place to buy tiles and good prices. Helpful advice and a strong range.",
+      "name": "Trade customer"
+    }
+  ]
+}
