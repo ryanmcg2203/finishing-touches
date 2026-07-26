@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ryanmcg2203.github.io/finishing-touches/sitemap.xml
