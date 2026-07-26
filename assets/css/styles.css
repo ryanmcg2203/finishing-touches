@@ -334,6 +334,10 @@ p {
   margin-top: 2rem;
 }
 
+.project-list {
+  margin-top: 1.6rem;
+}
+
 .mini-card,
 .product-card,
 .testimonial {
@@ -355,6 +359,22 @@ p {
   background: var(--stone);
   color: var(--clay);
   font-weight: 900;
+}
+
+.project-list .mini-card span {
+  width: auto;
+  min-width: 42px;
+  padding: 0 0.65rem;
+  border-radius: 999px;
+}
+
+.supplier-note {
+  max-width: 790px;
+  border-left: 4px solid var(--beige);
+  background: var(--stone);
+  padding: 1rem 1.1rem;
+  color: var(--charcoal);
+  font-weight: 700;
 }
 
 .hours {
